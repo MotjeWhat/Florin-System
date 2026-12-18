@@ -13,7 +13,7 @@ Infrastructure.
 Entertainment.
 Creation.
 
-I worked together with Eden (the planet we live on) to make a viable calculation wether how much worth your action in the world is, besides that I made calculation to which my system pays out in its extent of you actually Mastering yourself to be a bigger asset for yourself and the world. the calculation is set at 5000 Florins. It will be payed out every month.
+I worked together with Eden (the planet we live on) to make a viable calculation wether how much worth your action in the world is, besides that I made calculation to which my system pays out in its extent of you actually Mastering yourself to be a bigger asset for yourself and the world. the calculation is set at 5000 Florins per form of WORK. It will be payed out every month.
 
 Because the agreement Center behaves like the mythical quanting computer where it automatically utilises your explanation of the Word, it was easy to build a string to get to say when someone is a master. 
 An implemented Rule Checks wether how you come to action, by which it finds the reasons you move by and wether all the information comes your own thinking, or your mother setting you work. Eden could easily calculate worth of action and brought it to my creation.
