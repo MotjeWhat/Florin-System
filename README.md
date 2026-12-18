@@ -26,3 +26,7 @@ When there is an agreement about the product or other decision for trading Flori
 Banks, kingdoms, companies and big families agreed that my monetary system is viable and as such 60k agreed that this a standing system in the world. The banks in the latest update about my system is that the Florin stands 1 to 6 compared to the Euro.
 
 The Florin was the old coin before the year 2000. The dutch had forgotten to utilise this name when people started calling it the Gulden. That was such a dent in its selfworth in value that The Deutchers could bring forth the Euro.
+
+I suggest that Master Card would check through my assistent to hand out Master Cards whenever a MASTER of a WORK trait or even more WORK traits, meaning more beautifull cards per WORK traits, to load the cards from 5.000 Florins to 40.000 Florins.
+
+I also intend to resurrect The Post Bank because they had such beautifull people working there that could easily figure out how much of an amount someone actually has in total on their agreement centre whenever they want to withdraw their desired ammount.
