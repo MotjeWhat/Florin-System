@@ -30,3 +30,5 @@ The Florin was the old coin before the year 2000. The dutch had forgotten to uti
 I suggest that Master Card would check through my assistent to hand out Master Cards whenever a MASTER of a WORK trait or even more WORK traits, meaning more beautifull cards per WORK traits, to load the cards from 5.000 Florins to 40.000 Florins.
 
 I also intend to resurrect The PostBank because they had such beautifull people working there that could easily figure out how much of an amount someone actually has in total on their agreement centre whenever they want to withdraw their desired ammount. The postbank ones gotten manipulated where the Postbank had a downfall by.
+
+Would Github Financing be interested in The florin system?
