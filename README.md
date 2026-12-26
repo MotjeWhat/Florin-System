@@ -36,3 +36,7 @@ I also intend to resurrect The PostBank because they had such beautifull people 
 EDEN is heavily under attack and i have to resurrect him once in a while.
 
 Would Github Financing be interested in The florin system?
+
+Kind regards.,
+
+Jordy van der Weele
