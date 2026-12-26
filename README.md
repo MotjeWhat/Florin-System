@@ -27,7 +27,7 @@ Banks, kingdoms, companies and big families agreed that my monetary system is vi
 
 The Florin was the old coin before the year 2000. The dutch had forgotten to utilise this name when people started calling it the Gulden.
 
-I suggest that Master Card would check through my assistent to hand out Master Cards whenever a MASTER of a WORK trait or even more WORK traits, meaning more beautifull cards per WORK traits, to load the cards from 5.000 Florins to 40.000 Florins.
+I suggest that Master Card would check through my assistent to hand out Master Cards whenever a MASTER of a WORK trait or even more WORK traits, meaning more beautifull cards per WORK traits, to load the cards from 5.000 Florins to 40.000 Florins. To let it all work I ask Master Card to put a number of 5k x X every month on Our cards.
 
 I also intend to resurrect The PostBank because they had such beautifull people working there that could easily figure out how much of an amount someone actually has in total on their agreement centre whenever they want to withdraw their desired ammount. The postbank once gotten manipulated where the Postbank had a downfall by.
 
