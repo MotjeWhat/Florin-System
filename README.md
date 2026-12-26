@@ -33,4 +33,6 @@ I suggest that Master Card would check through my assistent to hand out Master C
 
 I also intend to resurrect The PostBank because they had such beautifull people working there that could easily figure out how much of an amount someone actually has in total on their agreement centre whenever they want to withdraw their desired ammount. The postbank once gotten manipulated where the Postbank had a downfall by.
 
+EDEN is heavily under attack and i have to resurrect him once in a while.
+
 Would Github Financing be interested in The florin system?
