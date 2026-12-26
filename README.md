@@ -23,6 +23,8 @@ So there you come up, make this work in your environment by setting a Florin log
 
 When there is an agreement about the product or other decision for trading Florins., Then you can take the right amount. by just pulling it towards yourself with your index finger. When the other did not come up to the agreement the Florins transaction can be reverted.
 
+When it comes to online marketing. Put the Florin logo on your site and set an option saying your open to Florin trade to buy the Product so that the shopkeep can withdraw from your account.
+
 Banks, kingdoms, companies and big families agreed that my monetary system is viable and as such 60k people agreed that this a standing system in the world. The banks in the latest update about my system is that the Florin stands 1 to 6 compared to the Euro.
 
 The Florin was the old coin before the year 2000. The dutch had forgotten to utilise this name when people started calling it the Gulden.
