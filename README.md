@@ -40,3 +40,5 @@ Would Github Financing be interested in The florin system?
 Kind regards.,
 
 Jordy van der Weele
+jordy.vdweele@gmail.com  
+0615112164
