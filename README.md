@@ -1,6 +1,6 @@
 # Florin-System
 My monetary system, Created upon the Agreement chakra is in need of grounding.
-I've build a working Monetary system on my agreement centree (chakra below the throat between color bones).
+I've build a working Monetary system on my agreement centre (chakra below the throat between color bones).
 
 By my Philosofy about words I came to the word WORK, as such time ive spent i came to that WORK can be dissected in 8 forms:
 
