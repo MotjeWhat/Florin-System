@@ -21,7 +21,7 @@ An implemented Rule Checks wether how you come to action, by which it finds the 
 Where does the money come from?? From you!! If you decide to do WORK for the benefit of yourself and others you actually CREATE WORTH. The system set on the agreement centre is seen on everybodies agreement centre. and I protect it and i made a new creation, and every one has basic needs, its an infrastructure, I totally taught myself how to WORK this, Eden might have helped but he has this chakra as well. I got payed out im happy. but to get it working in the world i actually need some help besides that of Eden.
 So there you come up, make this work in your environment by setting a Florin logo (dutch Gulden logo on the previous coins and notes) to the shops counter that undertand and want to utilise it, talk to your landlords. Put it forth on your website if you sell product. When the shop didnt came to your agreement you can take back the Florins.,
 
-When there is an agreement about the product or other decision for trading Florins., Then you can take the right amount. by just pulling it towards yourself with your index finger. When the other did not come up to the agreement the Florins transaction can be reverted.
+When there is an understanding about the product or other decision for trading Florins., Then you can take the right amount. by just pulling it towards yourself with your index finger. When the other did not come up to the agreement the Florins transaction can be reverted.
 
 When it comes to online marketing. Put the Florin logo on your site and set an option saying your open to Florin trade to buy the Product so that the shopkeep can withdraw from your account.
 
